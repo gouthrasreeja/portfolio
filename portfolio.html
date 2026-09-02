@@ -3,95 +3,583 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SREEJA GOUTHRA | Portfolio</title>
+
+    <title>Sreeja Gouthra | Software Developer</title>
+
     <style>
-        body {
-            font-family: 'Arial', sans-serif;
+        * {
             margin: 0;
             padding: 0;
-            background-color: #f5f5f5;
-            color: #333;
+            box-sizing: border-box;
         }
-        header, section, footer {
-            padding: 20px;
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background: #f5f7fa;
+            color: #222;
+        }
+
+        header {
+            background: #111827;
+            color: white;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        header h1 {
+            font-size: 44px;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 20px;
+            color: #d1d5db;
+            margin-bottom: 25px;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .buttons a {
+            display: inline-block;
+            padding: 12px 22px;
+            border-radius: 6px;
+            text-decoration: none;
+            background: white;
+            color: #111827;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .buttons a:hover {
+            transform: translateY(-2px);
+            opacity: 0.9;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 65px 20px;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 30px;
+            margin-bottom: 30px;
+            color: #111827;
+        }
+
+        .about {
+            text-align: center;
+            max-width: 850px;
+            margin: auto;
+            font-size: 17px;
+            color: #4b5563;
+        }
+
+        .education {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
             text-align: center;
         }
-        header {
-            background-color: #4CAF50;
-            color: white;
-            padding: 50px 20px;
+
+        .education h3 {
+            color: #111827;
+            margin-bottom: 8px;
         }
-        h1, h2 {
-            margin: 10px 0;
+
+        .education p {
+            color: #555;
         }
-        .skills, .projects {
-            display: flex;
-            flex-direction: column;
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
             gap: 15px;
-            max-width: 800px;
-            margin: auto;
         }
-        .skills div, .projects div {
+
+        .skill {
             background: white;
-            padding: 15px;
+            padding: 18px;
+            text-align: center;
             border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+            font-weight: bold;
         }
-        footer {
-            background-color: #333;
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 22px;
+        }
+
+        .project {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .project:hover {
+            transform: translateY(-5px);
+        }
+
+        .project h3 {
+            color: #111827;
+            margin-bottom: 10px;
+        }
+
+        .project p {
+            color: #555;
+            margin-bottom: 12px;
+        }
+
+        .tech {
+            font-size: 14px;
+            font-weight: bold;
+            color: #374151;
+        }
+
+        .project a {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 9px 15px;
+            background: #111827;
             color: white;
+            text-decoration: none;
+            border-radius: 5px;
             font-size: 14px;
         }
-        a {
-            color: #4CAF50;
+
+        .problem-solving {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        .problem-solving strong {
+            font-size: 32px;
+            display: block;
+            margin-bottom: 8px;
+            color: #111827;
+        }
+
+        .interests {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .interest {
+            background: white;
+            padding: 12px 18px;
+            border-radius: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+        }
+
+        footer {
+            background: #111827;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        footer p {
+            margin-bottom: 15px;
+            color: #d1d5db;
+        }
+
+        footer a {
+            color: white;
             text-decoration: none;
+            margin: 0 8px;
+            font-weight: bold;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 34px;
+            }
+
+            header p {
+                font-size: 17px;
+            }
+
+            section {
+                padding: 45px 15px;
+            }
         }
     </style>
 </head>
+
 <body>
+
+<!-- ==================== HEADER ==================== -->
 
 <header>
     <h1>SREEJA GOUTHRA</h1>
-    <p>Frontend Developer | Problem Solver</p>
+
+    <p>Software Developer | AI & Data Enthusiast</p>
+
+    <div class="buttons">
+        <a href="#projects">View Projects</a>
+        <a href="https://github.com/gouthrasreeja" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/sreeja-gouthra-a84802298"
+           target="_blank">LinkedIn</a>
+    </div>
 </header>
 
+
+<!-- ==================== ABOUT ==================== -->
+
 <section id="about">
+
     <h2>About Me</h2>
-    <p>I'm a passionate software developer who loves solving challenging problems through code. With a strong foundation in frontend development, data structures, and algorithms, I aim to build beautiful, scalable, and user-friendly web applications.</p>
+
+    <p class="about">
+        I'm a 2026 B.Tech graduate in Electronics and Communication Engineering
+        with a strong interest in software development, Artificial Intelligence,
+        Generative AI, and data-driven applications.
+
+        I enjoy solving problems through code and building practical projects
+        involving programming, data analysis, visualization, web development,
+        and software engineering.
+
+        My hands-on work includes Python and Java applications, SQL-based data
+        work, Power BI dashboards, web development, Git/GitHub, AWS fundamentals,
+        and software engineering projects.
+
+        I am actively seeking entry-level opportunities where I can apply my
+        technical skills, contribute to real-world projects, and continue
+        growing as a software and AI professional.
+    </p>
+
 </section>
+
+
+<!-- ==================== EDUCATION ==================== -->
+
+<section id="education">
+
+    <h2>Education</h2>
+
+    <div class="education">
+
+        <h3>Bachelor of Technology (B.Tech)</h3>
+
+        <p>
+            Electronics and Communication Engineering
+        </p>
+
+        <p>
+            2022 – 2026
+        </p>
+
+        <p>
+            CGPA: 9.25
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ==================== SKILLS ==================== -->
 
 <section id="skills">
-    <h2>Skills</h2>
+
+    <h2>Technical Skills</h2>
+
     <div class="skills">
-        <div>HTML</div>
-        <div>CSS</div>
-        <div>JavaScript</div>
-        <div>Java</div>
-        <div>Data Structures & Algorithms</div>
+
+        <div class="skill">Python</div>
+        <div class="skill">Java</div>
+        <div class="skill">SQL</div>
+        <div class="skill">Data Structures & Algorithms</div>
+
+        <div class="skill">Generative AI</div>
+        <div class="skill">Natural Language Processing</div>
+        <div class="skill">Large Language Models</div>
+        <div class="skill">Artificial Intelligence</div>
+
+        <div class="skill">NumPy</div>
+        <div class="skill">Pandas</div>
+        <div class="skill">Power BI</div>
+        <div class="skill">Data Analysis</div>
+
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">AWS</div>
+
+        <div class="skill">Git</div>
+        <div class="skill">GitHub</div>
+        <div class="skill">Problem Solving</div>
+        <div class="skill">Software Development</div>
+
     </div>
+
 </section>
+
+
+<!-- ==================== PROJECTS ==================== -->
 
 <section id="projects">
+
     <h2>Projects</h2>
+
     <div class="projects">
-        <div>
-            <h3>Amazon Clone Web App</h3>
-            <p>Developed a fully responsive Amazon clone using only HTML and CSS. Focused on replicating layout, design, and responsiveness without JavaScript functionality.</p>
-            <p><strong>Technologies:</strong> HTML, CSS</p>
-            <!-- If you have a GitHub repo or live site, you can add links here -->
+
+
+        <!-- HR ANALYTICS -->
+
+        <div class="project">
+
+            <h3>HR Analytics Dashboard – Power BI</h3>
+
+            <p>
+                Built an interactive HR analytics dashboard to analyze employee
+                presence, work-from-home, and sick-leave trends.
+            </p>
+
+            <p>
+                Created KPI cards, interactive visualizations, trend analysis,
+                filters, and summary tables to present workforce insights.
+            </p>
+
+            <p class="tech">
+                Technologies: Power BI, Data Analysis, Data Visualization
+            </p>
+
+            <a href="https://github.com/gouthrasreeja/HR-Analytics-Dashboard-PowerBI"
+               target="_blank">
+                View on GitHub
+            </a>
+
         </div>
-        <div>
-            <h3>Competitive Programming Profile</h3>
-            <p>Solved 145+ coding problems on platforms like LeetCode and GeeksforGeeks, strengthening skills in data structures, algorithms, and problem solving.</p>
+
+
+        <!-- E-COMMERCE -->
+
+        <div class="project">
+
+            <h3>E-Commerce Order Management System</h3>
+
+            <p>
+                Developed an order management application focused on handling
+                e-commerce order-related operations and workflows.
+            </p>
+
+            <p>
+                Designed the project to strengthen application development,
+                database, and programming fundamentals.
+            </p>
+
+            <p class="tech">
+                Technologies: Java, SQL, Database Management
+            </p>
+
+            <a href="https://github.com/gouthrasreeja/E-Commerce-Order-Management-System"
+               target="_blank">
+                View on GitHub
+            </a>
+
         </div>
+
+
+        <!-- RULEBOUND -->
+
+        <div class="project">
+
+            <h3>RuleBound</h3>
+
+            <p>
+                Software engineering project focused on deterministic validation
+                and repair with an emphasis on consistent and reproducible outputs.
+            </p>
+
+            <p>
+                Worked with structured validation, repair logic, documentation,
+                and version-controlled project development.
+            </p>
+
+            <p class="tech">
+                Technologies: Python, Software Engineering, Git/GitHub
+            </p>
+
+            <a href="https://github.com/gouthrasreeja/rulebound-round1"
+               target="_blank">
+                View on GitHub
+            </a>
+
+        </div>
+
+
+        <!-- PORTFOLIO -->
+
+        <div class="project">
+
+            <h3>Personal Portfolio Website</h3>
+
+            <p>
+                Designed and developed a responsive personal portfolio website
+                to showcase my technical skills, projects, education, and
+                professional profile.
+            </p>
+
+            <p class="tech">
+                Technologies: HTML, CSS, JavaScript
+            </p>
+
+            <a href="https://github.com/gouthrasreeja/gouthrasreeja.github.io"
+               target="_blank">
+                View on GitHub
+            </a>
+
+        </div>
+
+
+        <!-- TIC TAC TOE -->
+
+        <div class="project">
+
+            <h3>Tic-Tac-Toe</h3>
+
+            <p>
+                Developed a Tic-Tac-Toe game to practice programming logic,
+                conditional statements, user interaction, and application flow.
+            </p>
+
+            <p class="tech">
+                Technologies: Programming, Game Logic
+            </p>
+
+            <a href="https://github.com/gouthrasreeja/Tic-Tac-Toe"
+               target="_blank">
+                View on GitHub
+            </a>
+
+        </div>
+
+
+        <!-- WORD SCRAMBLE -->
+
+        <div class="project">
+
+            <h3>Word Scramble Game</h3>
+
+            <p>
+                Built an interactive word game focused on programming logic,
+                user interaction, and problem-solving.
+            </p>
+
+            <p class="tech">
+                Technologies: Programming, Game Development
+            </p>
+
+            <a href="https://github.com/gouthrasreeja/Word-Scramble-Game"
+               target="_blank">
+                View on GitHub
+            </a>
+
+        </div>
+
     </div>
+
 </section>
 
+
+<!-- ==================== PROBLEM SOLVING ==================== -->
+
+<section id="problem-solving">
+
+    <h2>Problem Solving</h2>
+
+    <div class="problem-solving">
+
+        <strong>145+ Problems Solved</strong>
+
+        <p>
+            Solved coding problems across platforms such as LeetCode and
+            GeeksforGeeks, strengthening my understanding of Data Structures,
+            Algorithms, logical thinking, and problem solving.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ==================== CURRENT INTERESTS ==================== -->
+
+<section id="interests">
+
+    <h2>Currently Exploring</h2>
+
+    <div class="interests">
+
+        <div class="interest">Generative AI</div>
+        <div class="interest">LLMs</div>
+        <div class="interest">NLP</div>
+        <div class="interest">Embeddings</div>
+        <div class="interest">Transformer Architecture</div>
+        <div class="interest">AI Applications</div>
+        <div class="interest">Cloud Engineering</div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================== CONTACT ==================== -->
+
 <footer>
-    <p>Contact: <a href="mailto:228r1a0426@cmrec.ac.in">228r1a0426@cmrec.ac.in</a> | 
-    <a href="https://github.com/gouthrasreeja" target="_blank">GitHub</a> | 
-    <a href="https://www.linkedin.com/in/sreeja-gouthra-a84802298" target="_blank">LinkedIn</a></p>
+
+    <p>
+        Open to entry-level Software, AI, Data, and related opportunities.
+    </p>
+
+    <div>
+
+        <a href="mailto:228r1a0426@cmrec.ac.in">
+            Email
+        </a>
+
+        <a href="https://github.com/gouthrasreeja"
+           target="_blank">
+            GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/sreeja-gouthra-a84802298"
+           target="_blank">
+            LinkedIn
+        </a>
+
+    </div>
+
 </footer>
 
+</body>
+</html>
 </body>
 </html>
