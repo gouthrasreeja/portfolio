@@ -18,190 +18,166 @@
         }
 
         body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
+            font-family: Arial, Helvetica, sans-serif;
             background: #f5f7fa;
-            color: #222;
+            color: #1f2937;
         }
+
+        /* ================= HEADER ================= */
 
         header {
             background: #111827;
             color: white;
             text-align: center;
-            padding: 90px 20px;
+            padding: 42px 20px 35px;
         }
 
         header h1 {
-            font-size: 44px;
-            margin-bottom: 10px;
+            font-size: 42px;
             letter-spacing: 1px;
+            margin-bottom: 8px;
         }
 
         header p {
-            font-size: 20px;
+            font-size: 18px;
             color: #d1d5db;
-            margin-bottom: 25px;
+            margin-bottom: 18px;
         }
 
         .buttons {
             display: flex;
             justify-content: center;
-            gap: 15px;
-            flex-wrap: wrap;
+            gap: 10px;
         }
 
         .buttons a {
-            display: inline-block;
-            padding: 12px 22px;
-            border-radius: 6px;
             text-decoration: none;
-            background: white;
             color: #111827;
+            background: white;
+            padding: 9px 18px;
+            border-radius: 5px;
+            font-size: 13px;
             font-weight: bold;
-            transition: 0.3s;
         }
 
         .buttons a:hover {
-            transform: translateY(-2px);
-            opacity: 0.9;
+            opacity: 0.85;
         }
 
-        section {
-            max-width: 1000px;
+        /* ================= MAIN ================= */
+
+        main {
+            max-width: 1200px;
             margin: auto;
-            padding: 65px 20px;
+            padding: 25px 25px 40px;
         }
 
-        section h2 {
+        .section-title {
             text-align: center;
-            font-size: 30px;
-            margin-bottom: 30px;
+            font-size: 23px;
+            margin-bottom: 12px;
             color: #111827;
         }
+
+        /* ================= ABOUT ================= */
 
         .about {
-            text-align: center;
-            max-width: 850px;
+            max-width: 1000px;
             margin: auto;
-            font-size: 17px;
-            color: #4b5563;
-        }
-
-        .education {
-            background: white;
-            padding: 25px;
-            border-radius: 10px;
-            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
             text-align: center;
+            font-size: 14px;
+            line-height: 1.55;
+            color: #4b5563;
+            margin-bottom: 24px;
         }
 
-        .education h3 {
-            color: #111827;
-            margin-bottom: 8px;
-        }
-
-        .education p {
-            color: #555;
-        }
+        /* ================= SKILLS ================= */
 
         .skills {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-            gap: 15px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            max-width: 1000px;
+            margin: 0 auto 25px;
         }
 
         .skill {
             background: white;
-            padding: 18px;
-            text-align: center;
-            border-radius: 8px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+            padding: 7px 12px;
+            border-radius: 5px;
+            box-shadow: 0 1px 5px rgba(0,0,0,0.08);
+            font-size: 12px;
             font-weight: bold;
         }
 
+        /* ================= PROJECTS ================= */
+
         .projects {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 22px;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin-top: 5px;
         }
 
         .project {
             background: white;
-            padding: 25px;
-            border-radius: 10px;
-            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
-            transition: 0.3s;
-        }
-
-        .project:hover {
-            transform: translateY(-5px);
+            padding: 18px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            min-height: 190px;
+            display: flex;
+            flex-direction: column;
         }
 
         .project h3 {
+            font-size: 16px;
             color: #111827;
-            margin-bottom: 10px;
+            margin-bottom: 9px;
         }
 
         .project p {
-            color: #555;
-            margin-bottom: 12px;
+            font-size: 12px;
+            line-height: 1.5;
+            color: #4b5563;
+            margin-bottom: 8px;
         }
 
         .tech {
-            font-size: 14px;
+            font-size: 11px !important;
             font-weight: bold;
-            color: #374151;
+            color: #374151 !important;
+            margin-top: auto;
         }
 
         .project a {
             display: inline-block;
-            margin-top: 12px;
-            padding: 9px 15px;
+            margin-top: 8px;
+            text-decoration: none;
             background: #111827;
             color: white;
-            text-decoration: none;
-            border-radius: 5px;
-            font-size: 14px;
-        }
-
-        .problem-solving {
-            background: white;
-            padding: 30px;
-            border-radius: 10px;
+            padding: 7px 11px;
+            border-radius: 4px;
+            font-size: 11px;
             text-align: center;
-            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
         }
 
-        .problem-solving strong {
-            font-size: 32px;
-            display: block;
-            margin-bottom: 8px;
-            color: #111827;
+        .project a:hover {
+            opacity: 0.85;
         }
 
-        .interests {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 12px;
-        }
-
-        .interest {
-            background: white;
-            padding: 12px 18px;
-            border-radius: 20px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
-        }
+        /* ================= FOOTER ================= */
 
         footer {
             background: #111827;
             color: white;
             text-align: center;
-            padding: 35px 20px;
+            padding: 18px;
+            font-size: 12px;
         }
 
         footer p {
-            margin-bottom: 15px;
+            margin-bottom: 7px;
             color: #d1d5db;
         }
 
@@ -212,21 +188,39 @@
             font-weight: bold;
         }
 
-        footer a:hover {
-            text-decoration: underline;
+        /* ================= RESPONSIVE ================= */
+
+        @media (max-width: 1000px) {
+
+            .projects {
+                grid-template-columns: repeat(2, 1fr);
+            }
         }
 
         @media (max-width: 600px) {
+
+            header {
+                padding: 35px 15px 28px;
+            }
+
             header h1 {
-                font-size: 34px;
+                font-size: 32px;
             }
 
             header p {
-                font-size: 17px;
+                font-size: 16px;
             }
 
-            section {
-                padding: 45px 15px;
+            main {
+                padding: 22px 15px;
+            }
+
+            .projects {
+                grid-template-columns: 1fr;
+            }
+
+            .about {
+                font-size: 13px;
             }
         }
     </style>
@@ -234,336 +228,17 @@
 
 <body>
 
-<!-- ==================== HEADER ==================== -->
+<!-- ================= HEADER ================= -->
 
 <header>
+
     <h1>SREEJA GOUTHRA</h1>
 
-    <p>Software Developer | AI & Data Enthusiast</p>
+    <p>Software Developer | AI &amp; Data Enthusiast</p>
 
     <div class="buttons">
+
         <a href="#projects">View Projects</a>
-        <a href="https://github.com/gouthrasreeja" target="_blank">GitHub</a>
-        <a href="https://www.linkedin.com/in/sreeja-gouthra-a84802298"
-           target="_blank">LinkedIn</a>
-    </div>
-</header>
-
-
-<!-- ==================== ABOUT ==================== -->
-
-<section id="about">
-
-    <h2>About Me</h2>
-
-    <p class="about">
-        I'm a 2026 B.Tech graduate in Electronics and Communication Engineering
-        with a strong interest in software development, Artificial Intelligence,
-        Generative AI, and data-driven applications.
-
-        I enjoy solving problems through code and building practical projects
-        involving programming, data analysis, visualization, web development,
-        and software engineering.
-
-        My hands-on work includes Python and Java applications, SQL-based data
-        work, Power BI dashboards, web development, Git/GitHub, AWS fundamentals,
-        and software engineering projects.
-
-        I am actively seeking entry-level opportunities where I can apply my
-        technical skills, contribute to real-world projects, and continue
-        growing as a software and AI professional.
-    </p>
-
-</section>
-
-
-<!-- ==================== EDUCATION ==================== -->
-
-<section id="education">
-
-    <h2>Education</h2>
-
-    <div class="education">
-
-        <h3>Bachelor of Technology (B.Tech)</h3>
-
-        <p>
-            Electronics and Communication Engineering
-        </p>
-
-        <p>
-            2022 – 2026
-        </p>
-
-        <p>
-            CGPA: 9.25
-        </p>
-
-    </div>
-
-</section>
-
-
-<!-- ==================== SKILLS ==================== -->
-
-<section id="skills">
-
-    <h2>Technical Skills</h2>
-
-    <div class="skills">
-
-        <div class="skill">Python</div>
-        <div class="skill">Java</div>
-        <div class="skill">SQL</div>
-        <div class="skill">Data Structures & Algorithms</div>
-
-        <div class="skill">Generative AI</div>
-        <div class="skill">Natural Language Processing</div>
-        <div class="skill">Large Language Models</div>
-        <div class="skill">Artificial Intelligence</div>
-
-        <div class="skill">NumPy</div>
-        <div class="skill">Pandas</div>
-        <div class="skill">Power BI</div>
-        <div class="skill">Data Analysis</div>
-
-        <div class="skill">HTML</div>
-        <div class="skill">CSS</div>
-        <div class="skill">JavaScript</div>
-        <div class="skill">AWS</div>
-
-        <div class="skill">Git</div>
-        <div class="skill">GitHub</div>
-        <div class="skill">Problem Solving</div>
-        <div class="skill">Software Development</div>
-
-    </div>
-
-</section>
-
-
-<!-- ==================== PROJECTS ==================== -->
-
-<section id="projects">
-
-    <h2>Projects</h2>
-
-    <div class="projects">
-
-
-        <!-- HR ANALYTICS -->
-
-        <div class="project">
-
-            <h3>HR Analytics Dashboard – Power BI</h3>
-
-            <p>
-                Built an interactive HR analytics dashboard to analyze employee
-                presence, work-from-home, and sick-leave trends.
-            </p>
-
-            <p>
-                Created KPI cards, interactive visualizations, trend analysis,
-                filters, and summary tables to present workforce insights.
-            </p>
-
-            <p class="tech">
-                Technologies: Power BI, Data Analysis, Data Visualization
-            </p>
-
-            <a href="https://github.com/gouthrasreeja/HR-Analytics-Dashboard-PowerBI"
-               target="_blank">
-                View on GitHub
-            </a>
-
-        </div>
-
-
-        <!-- E-COMMERCE -->
-
-        <div class="project">
-
-            <h3>E-Commerce Order Management System</h3>
-
-            <p>
-                Developed an order management application focused on handling
-                e-commerce order-related operations and workflows.
-            </p>
-
-            <p>
-                Designed the project to strengthen application development,
-                database, and programming fundamentals.
-            </p>
-
-            <p class="tech">
-                Technologies: Java, SQL, Database Management
-            </p>
-
-            <a href="https://github.com/gouthrasreeja/E-Commerce-Order-Management-System"
-               target="_blank">
-                View on GitHub
-            </a>
-
-        </div>
-
-
-        <!-- RULEBOUND -->
-
-        <div class="project">
-
-            <h3>RuleBound</h3>
-
-            <p>
-                Software engineering project focused on deterministic validation
-                and repair with an emphasis on consistent and reproducible outputs.
-            </p>
-
-            <p>
-                Worked with structured validation, repair logic, documentation,
-                and version-controlled project development.
-            </p>
-
-            <p class="tech">
-                Technologies: Python, Software Engineering, Git/GitHub
-            </p>
-
-            <a href="https://github.com/gouthrasreeja/rulebound-round1"
-               target="_blank">
-                View on GitHub
-            </a>
-
-        </div>
-
-
-        <!-- PORTFOLIO -->
-
-        <div class="project">
-
-            <h3>Personal Portfolio Website</h3>
-
-            <p>
-                Designed and developed a responsive personal portfolio website
-                to showcase my technical skills, projects, education, and
-                professional profile.
-            </p>
-
-            <p class="tech">
-                Technologies: HTML, CSS, JavaScript
-            </p>
-
-            <a href="https://github.com/gouthrasreeja/gouthrasreeja.github.io"
-               target="_blank">
-                View on GitHub
-            </a>
-
-        </div>
-
-
-        <!-- TIC TAC TOE -->
-
-        <div class="project">
-
-            <h3>Tic-Tac-Toe</h3>
-
-            <p>
-                Developed a Tic-Tac-Toe game to practice programming logic,
-                conditional statements, user interaction, and application flow.
-            </p>
-
-            <p class="tech">
-                Technologies: Programming, Game Logic
-            </p>
-
-            <a href="https://github.com/gouthrasreeja/Tic-Tac-Toe"
-               target="_blank">
-                View on GitHub
-            </a>
-
-        </div>
-
-
-        <!-- WORD SCRAMBLE -->
-
-        <div class="project">
-
-            <h3>Word Scramble Game</h3>
-
-            <p>
-                Built an interactive word game focused on programming logic,
-                user interaction, and problem-solving.
-            </p>
-
-            <p class="tech">
-                Technologies: Programming, Game Development
-            </p>
-
-            <a href="https://github.com/gouthrasreeja/Word-Scramble-Game"
-               target="_blank">
-                View on GitHub
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- ==================== PROBLEM SOLVING ==================== -->
-
-<section id="problem-solving">
-
-    <h2>Problem Solving</h2>
-
-    <div class="problem-solving">
-
-        <strong>145+ Problems Solved</strong>
-
-        <p>
-            Solved coding problems across platforms such as LeetCode and
-            GeeksforGeeks, strengthening my understanding of Data Structures,
-            Algorithms, logical thinking, and problem solving.
-        </p>
-
-    </div>
-
-</section>
-
-
-<!-- ==================== CURRENT INTERESTS ==================== -->
-
-<section id="interests">
-
-    <h2>Currently Exploring</h2>
-
-    <div class="interests">
-
-        <div class="interest">Generative AI</div>
-        <div class="interest">LLMs</div>
-        <div class="interest">NLP</div>
-        <div class="interest">Embeddings</div>
-        <div class="interest">Transformer Architecture</div>
-        <div class="interest">AI Applications</div>
-        <div class="interest">Cloud Engineering</div>
-
-    </div>
-
-</section>
-
-
-<!-- ==================== CONTACT ==================== -->
-
-<footer>
-
-    <p>
-        Open to entry-level Software, AI, Data, and related opportunities.
-    </p>
-
-    <div>
-
-        <a href="mailto:228r1a0426@cmrec.ac.in">
-            Email
-        </a>
 
         <a href="https://github.com/gouthrasreeja"
            target="_blank">
@@ -577,9 +252,212 @@
 
     </div>
 
+</header>
+
+
+<!-- ================= MAIN ================= -->
+
+<main>
+
+    <!-- ABOUT -->
+
+    <section id="about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <p class="about">
+            I'm a 2026 B.Tech graduate in Electronics and Communication Engineering
+            with a strong interest in software development, Artificial Intelligence,
+            Generative AI, and data-driven applications. I enjoy solving problems
+            through code and building practical projects involving programming,
+            data analysis, visualization, web development, and software engineering.
+        </p>
+
+    </section>
+
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+
+        <h2 class="section-title">Technical Skills</h2>
+
+        <div class="skills">
+
+            <div class="skill">Python</div>
+            <div class="skill">Java</div>
+            <div class="skill">SQL</div>
+            <div class="skill">DSA</div>
+            <div class="skill">Generative AI</div>
+            <div class="skill">NLP</div>
+            <div class="skill">LLMs</div>
+            <div class="skill">Artificial Intelligence</div>
+            <div class="skill">NumPy</div>
+            <div class="skill">Pandas</div>
+            <div class="skill">Power BI</div>
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">AWS</div>
+            <div class="skill">Git/GitHub</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+
+        <h2 class="section-title">Featured Projects</h2>
+
+        <div class="projects">
+
+
+            <!-- PROJECT 1 -->
+
+            <div class="project">
+
+                <h3>HR Analytics Dashboard</h3>
+
+                <p>
+                    Built an interactive HR analytics dashboard to analyze
+                    employee presence, work-from-home, and sick-leave trends.
+                </p>
+
+                <p>
+                    Created KPI cards, visualizations, filters, and summary
+                    reports for workforce insights.
+                </p>
+
+                <p class="tech">
+                    Power BI | Data Analysis | Visualization
+                </p>
+
+                <a href="https://github.com/gouthrasreeja/HR-Analytics-Dashboard-PowerBI"
+                   target="_blank">
+                    View Project
+                </a>
+
+            </div>
+
+
+            <!-- PROJECT 2 -->
+
+            <div class="project">
+
+                <h3>E-Commerce Order Management</h3>
+
+                <p>
+                    Developed an order management application focused on
+                    e-commerce order-related operations and workflows.
+                </p>
+
+                <p>
+                    Built to strengthen application development, programming,
+                    and database fundamentals.
+                </p>
+
+                <p class="tech">
+                    Java | SQL | Database Management
+                </p>
+
+                <a href="https://github.com/gouthrasreeja/E-Commerce-Order-Management-System"
+                   target="_blank">
+                    View Project
+                </a>
+
+            </div>
+
+
+            <!-- PROJECT 3 -->
+
+            <div class="project">
+
+                <h3>RuleBound</h3>
+
+                <p>
+                    Software engineering project focused on deterministic
+                    validation and repair with an emphasis on consistent,
+                    reproducible outputs.
+                </p>
+
+                <p>
+                    Includes structured validation, repair logic,
+                    documentation, and version control.
+                </p>
+
+                <p class="tech">
+                    Python | Software Engineering | Git/GitHub
+                </p>
+
+                <a href="https://github.com/gouthrasreeja/rulebound-round1"
+                   target="_blank">
+                    View Project
+                </a>
+
+            </div>
+
+
+            <!-- PROJECT 4 -->
+
+            <div class="project">
+
+                <h3>Personal Portfolio</h3>
+
+                <p>
+                    Designed and developed a responsive personal portfolio
+                    website to showcase technical skills, projects,
+                    education, and professional information.
+                </p>
+
+                <p>
+                    Built with a clean, responsive layout and direct links
+                    to project repositories.
+                </p>
+
+                <p class="tech">
+                    HTML | CSS | JavaScript
+                </p>
+
+                <a href="https://github.com/gouthrasreeja/gouthrasreeja.github.io"
+                   target="_blank">
+                    View Project
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <p>
+        Open to entry-level Software, AI, Data, and related opportunities.
+    </p>
+
+    <a href="mailto:228r1a0426@cmrec.ac.in">
+        Email
+    </a>
+
+    <a href="https://github.com/gouthrasreeja"
+       target="_blank">
+        GitHub
+    </a>
+
+    <a href="https://www.linkedin.com/in/sreeja-gouthra-a84802298"
+       target="_blank">
+        LinkedIn
+    </a>
+
 </footer>
 
-</body>
-</html>
 </body>
 </html>
